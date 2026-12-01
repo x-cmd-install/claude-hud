@@ -14,14 +14,14 @@ x install claude-hud
 
 ## Code insight
 
-Total: **13,656** lines of code across **145** files in the top 5 languages.
+Total: **13,673** lines of code across **145** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 8,056 | 469 | 833 | 57 |
-| TypeScript | 4,520 | 469 | 544 | 49 |
+| JavaScript | 8,071 | 470 | 835 | 57 |
+| TypeScript | 4,522 | 470 | 544 | 49 |
 | Json | 1,080 | 0 | 0 | 27 |
-| Markdown | 0 | 795 | 311 | 10 |
+| Markdown | 0 | 798 | 313 | 10 |
 | Text | 0 | 487 | 127 | 2 |
 
 ## Source
@@ -32,26 +32,26 @@ Total: **13,656** lines of code across **145** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-11-02)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 29,330 · **Forks**: 1,351 · **Open issues**: 314 · **Contributors**: 123
+- **Stars**: 29,337 · **Forks**: 1,352 · **Open issues**: 315 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 365 · **Open PRs**: 4 · **Closed issues**: 307 · **Open issues**: 7 · **Commits**: 906
+- **Releases**: 32 · **Merged PRs**: 367 · **Open PRs**: 4 · **Closed issues**: 308 · **Open issues**: 7 · **Commits**: 908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 24 | 4 | 8 | 7 | 14 |
-| last60d | 2026-10-01 | 14 | 52 | 4 | 24 | 7 | 77 |
-| 90d | 2026-09-01 | 14 | 82 | 4 | 36 | 7 | 134 |
-| last180d | 2026-06-03 | 29 | 163 | 4 | 79 | 7 | 265 |
-| 360d | 2025-12-05 | 32 | 365 | 4 | 307 | 7 | 810 |
-| last720d | 2024-12-10 | 32 | 365 | 4 | 307 | 7 | 906 |
+| 30d | 2026-11-01 | 2 | 23 | 4 | 9 | 7 | 16 |
+| last60d | 2026-10-02 | 12 | 54 | 4 | 24 | 7 | 79 |
+| 90d | 2026-09-02 | 14 | 83 | 4 | 35 | 7 | 136 |
+| last180d | 2026-06-04 | 28 | 165 | 4 | 79 | 7 | 267 |
+| 360d | 2025-12-06 | 32 | 367 | 4 | 308 | 7 | 812 |
+| last720d | 2024-12-11 | 32 | 367 | 4 | 308 | 7 | 908 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-hud lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:38:06Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:26:00Z._
