@@ -1,0 +1,121 @@
+about:
+  description: "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress"
+  license: MIT
+  homepage: 
+  head: 579dbbf
+  archived: false
+  latestVersion: "v0.15.0"
+  latestRelease: "v0.15.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T21:53:04Z
+timeline:
+  created: 2026-01-02
+  lastCommit: 2026-12-01
+  lastVersion: 2026-11-02
+  lastRelease: 2026-11-02
+  lastPrerelease: 
+popularity:
+  star: 29345
+  watcher: 36
+  fork: 1353
+  release: 32
+  contributor: 123
+  pullRequest: 569
+  issue: 316
+language:
+  JavaScript: 462596
+  TypeScript: 240972
+totalBytes: 703568
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 1
+    mergedPR: 19
+    openPR: 4
+    closedIssue: 9
+    openIssue: 7
+    commit: 16
+  last60d:
+    since: 2026-10-03
+    release: 12
+    mergedPR: 54
+    openPR: 4
+    closedIssue: 24
+    openIssue: 8
+    commit: 79
+  last90d:
+    since: 2026-09-03
+    release: 14
+    mergedPR: 83
+    openPR: 4
+    closedIssue: 33
+    openIssue: 8
+    commit: 136
+  last180d:
+    since: 2026-06-05
+    release: 28
+    mergedPR: 165
+    openPR: 4
+    closedIssue: 79
+    openIssue: 8
+    commit: 267
+  last360d:
+    since: 2025-12-07
+    release: 32
+    mergedPR: 367
+    openPR: 4
+    closedIssue: 308
+    openIssue: 8
+    commit: 812
+  last720d:
+    since: 2024-12-12
+    release: 32
+    mergedPR: 367
+    openPR: 4
+    closedIssue: 308
+    openIssue: 8
+    commit: 908
+total:
+  release: 32
+  mergedPR: 367
+  openPR: 4
+  closedIssue: 308
+  openIssue: 8
+  commit: 908
+---
+path: /home/runner/.x-repo/github.com/jarrodwatts/claude-hud
+collectedAt: 2026-12-02T21:53:05Z
+loc:
+  JavaScript:
+    code: 8071
+    comments: 470
+    blanks: 835
+    files: 57
+  TypeScript:
+    code: 4522
+    comments: 470
+    blanks: 544
+    files: 49
+  Json:
+    code: 1080
+    comments: 0
+    blanks: 0
+    files: 27
+  Markdown:
+    code: 0
+    comments: 798
+    blanks: 313
+    files: 10
+  Text:
+    code: 0
+    comments: 487
+    blanks: 127
+    files: 2
+total:
+  code: 13693
+  comments: 2225
+  blanks: 1819
+  files: 145
+---
+
+---

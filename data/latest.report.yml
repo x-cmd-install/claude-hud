@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.15.0"
   latestRelease: "v0.15.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:25:52Z
+  collectedAt: 2026-12-02T21:53:04Z
 timeline:
   created: 2026-01-02
   lastCommit: 2026-12-01
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-11-02
   lastPrerelease: 
 popularity:
-  star: 29337
+  star: 29345
   watcher: 36
-  fork: 1352
+  fork: 1353
   release: 32
   contributor: 123
   pullRequest: 569
-  issue: 315
+  issue: 316
 language:
   JavaScript: 462596
   TypeScript: 240972
 totalBytes: 703568
 recent:
   last30d:
-    since: 2026-11-01
-    release: 2
-    mergedPR: 23
+    since: 2026-11-02
+    release: 1
+    mergedPR: 19
     openPR: 4
     closedIssue: 9
     openIssue: 7
     commit: 16
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 12
     mergedPR: 54
     openPR: 4
     closedIssue: 24
-    openIssue: 7
+    openIssue: 8
     commit: 79
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 14
     mergedPR: 83
     openPR: 4
-    closedIssue: 35
-    openIssue: 7
+    closedIssue: 33
+    openIssue: 8
     commit: 136
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 28
     mergedPR: 165
     openPR: 4
     closedIssue: 79
-    openIssue: 7
+    openIssue: 8
     commit: 267
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 32
     mergedPR: 367
     openPR: 4
     closedIssue: 308
-    openIssue: 7
+    openIssue: 8
     commit: 812
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 32
     mergedPR: 367
     openPR: 4
     closedIssue: 308
-    openIssue: 7
+    openIssue: 8
     commit: 908
 total:
   release: 32
   mergedPR: 367
   openPR: 4
   closedIssue: 308
-  openIssue: 7
+  openIssue: 8
   commit: 908
 ---
 path: /home/runner/.x-repo/github.com/jarrodwatts/claude-hud
-collectedAt: 2026-12-01T16:25:54Z
+collectedAt: 2026-12-02T21:53:05Z
 loc:
   JavaScript:
     code: 8071
