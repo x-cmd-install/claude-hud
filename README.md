@@ -32,26 +32,26 @@ Total: **14,067** lines of code across **148** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-11-02)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 29,357 · **Forks**: 1,356 · **Open issues**: 323 · **Contributors**: 124
+- **Stars**: 29,365 · **Forks**: 1,357 · **Open issues**: 325 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 381 · **Open PRs**: 5 · **Closed issues**: 316 · **Open issues**: 7 · **Commits**: 922
+- **Releases**: 32 · **Merged PRs**: 382 · **Open PRs**: 5 · **Closed issues**: 316 · **Open issues**: 9 · **Commits**: 923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 28 | 3 | 15 | 5 | 26 |
-| last60d | 2026-10-09 | 12 | 66 | 5 | 29 | 7 | 75 |
-| 90d | 2026-09-09 | 14 | 93 | 5 | 40 | 7 | 150 |
-| last180d | 2026-06-11 | 27 | 171 | 5 | 82 | 7 | 261 |
-| 360d | 2025-12-13 | 32 | 381 | 5 | 316 | 7 | 826 |
-| last720d | 2024-12-18 | 32 | 381 | 5 | 316 | 7 | 922 |
+| 30d | 2026-11-09 | 0 | 28 | 2 | 14 | 7 | 27 |
+| last60d | 2026-10-10 | 12 | 66 | 5 | 28 | 9 | 76 |
+| 90d | 2026-09-10 | 14 | 94 | 5 | 39 | 9 | 151 |
+| last180d | 2026-06-12 | 27 | 170 | 5 | 81 | 9 | 262 |
+| 360d | 2025-12-14 | 32 | 382 | 5 | 316 | 9 | 827 |
+| last720d | 2024-12-19 | 32 | 382 | 5 | 316 | 9 | 923 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-hud lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:02:57Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:24:43Z._
