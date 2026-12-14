@@ -36,7 +36,7 @@ Total: **14,067** lines of code across **148** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,373 · **Forks**: 1,363 · **Open issues**: 325 · **Contributors**: 124
+- **Stars**: 29,383 · **Forks**: 1,362 · **Open issues**: 325 · **Contributors**: 124
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **14,067** lines of code across **148** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 27 | 3 | 14 | 7 | 27 |
-| last60d | 2026-10-14 | 9 | 64 | 6 | 25 | 9 | 66 |
-| 90d | 2026-09-14 | 14 | 94 | 6 | 39 | 9 | 151 |
-| last180d | 2026-06-16 | 26 | 165 | 6 | 79 | 9 | 245 |
-| 360d | 2025-12-18 | 32 | 382 | 6 | 316 | 9 | 827 |
-| last720d | 2024-12-23 | 32 | 382 | 6 | 316 | 9 | 923 |
+| 30d | 2026-11-14 | 0 | 27 | 3 | 14 | 7 | 27 |
+| last60d | 2026-10-15 | 9 | 64 | 6 | 25 | 9 | 66 |
+| 90d | 2026-09-15 | 14 | 92 | 6 | 39 | 9 | 151 |
+| last180d | 2026-06-17 | 26 | 165 | 6 | 76 | 9 | 245 |
+| 360d | 2025-12-19 | 32 | 382 | 6 | 316 | 9 | 827 |
+| last720d | 2024-12-24 | 32 | 382 | 6 | 316 | 9 | 923 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-hud lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:03:39Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:27:02Z._
